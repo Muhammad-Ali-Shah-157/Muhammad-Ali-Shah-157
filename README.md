@@ -169,26 +169,7 @@ A web-based banking system containing separate functionality for users and admin
 
 **Technologies:** `PHP` `MySQL` `HTML` `CSS` `JavaScript`
 
----
 
-## 🌍 Cloud Bridge Tours & Travels
-
-**Web Development Project**
-
-A modern tourism website designed to present destinations, travel packages, services, and contact information.
-
-### Features
-
-* 🏝️ Destinations
-* 🎒 Travel packages
-* 🧭 Services
-* 📱 Responsive design
-* 🎨 Modern UI
-* 🔗 Interactive navigation
-
-**Technologies:** `HTML5` `CSS3` `JavaScript`
-
----
 
 # 🧠 Computer Science Skills
 
