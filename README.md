@@ -1,7 +1,13 @@
-# 👋 Hey, I'm Muhammad Ali Shah
+<!-- ========================= HEADER ========================= -->
+
+<h1 align="center">Hi 👋, I'm Muhammad Ali Shah</h1>
+
+<h3 align="center">
+Computer Science Student | Software Developer | AI & ML Enthusiast | Cybersecurity Enthusiast
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Web+Developer;Software+Developer;AI+%26+Machine+Learning+Enthusiast;Cybersecurity+Enthusiast;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Software+Developer;Web+Developer;AI+%26+Machine+Learning+Enthusiast;Cybersecurity+Enthusiast;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -10,223 +16,217 @@
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-```text
-🎓 Computer Science Student
-💻 Web Developer
-🤖 AI & Machine Learning Enthusiast
-🔐 Interested in Cybersecurity
-🗄️ Database & Backend Development
-🌱 Always learning new technologies
-🚀 Building practical projects
-```
+<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-I am a Computer Science student passionate about **web technologies, artificial intelligence, machine learning, cybersecurity, and databases**.
+🎓 I'm a **Computer Science student** passionate about technology and web development.
 
-I enjoy turning ideas into practical projects and continuously improving my programming and problem-solving skills.
+💻 I enjoy building practical applications and learning how different technologies work together.
+
+🤖 I'm interested in **Artificial Intelligence, Machine Learning, and intelligent systems**.
+
+🔐 I'm also exploring **Cybersecurity and secure application development**.
+
+🌐 I work with **Web Development, PHP, MySQL, HTML, CSS, and JavaScript**.
+
+🧠 I enjoy solving problems using **Data Structures and Algorithms**.
+
+🚀 My goal is to continuously improve my skills by **learning, building, testing, and improving**.
+
+<br clear="right"/>
 
 ---
 
-## ⚡ Tech Stack
+# 🛠️ Languages & Tools
 
 ### 💻 Programming Languages
 
-<p>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=cpp,cs,python,php,js" />
 </p>
 
 ### 🌐 Web Development
 
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,php" />
 </p>
 
 ### 🤖 AI & Machine Learning
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/ANN-Artificial%20Neural%20Network-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+<img src="https://img.shields.io/badge/ANN-8A2BE2?style=for-the-badge"/>
 </p>
 
 ### 🔐 Cybersecurity
 
-<p>
-<img src="https://img.shields.io/badge/Information%20Security-8B0000?style=for-the-badge&logo=shield&logoColor=white"/>
-<img src="https://img.shields.io/badge/Encryption-000000?style=for-the-badge&logo=letsencrypt&logoColor=white"/>
-<img src="https://img.shields.io/badge/Socket%20Programming-2C3E50?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Client--Server-34495E?style=for-the-badge"/>
+<p align="left">
+<img src="https://img.shields.io/badge/Information%20Security-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Encryption-8B0000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Socket%20Programming-34495E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Client--Server-2C3E50?style=for-the-badge"/>
 </p>
 
 ### 🗄️ Databases
 
-<p>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql" />
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
 <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
 </p>
 
-### 🛠️ Tools & Platforms
+### 🔧 Tools
 
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux" />
 <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white"/>
 </p>
 
 ---
 
-# 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
+# 🚀 My Projects
 
 ## 🔐 Secure Chat Application
 
-A secure client-server chat application developed as an Information Security project.
+**Information Security Project**
 
-### ✨ Features
+A secure client-server chat application focused on secure communication and basic information security concepts.
 
-* 🔒 Secure message communication
+### Features
+
+* 🔒 Secure communication
 * 🔑 User authentication
 * 🛡️ Message encryption
-* 💬 Client-server architecture
-* 📡 Network communication
-* 🖥️ GUI-based interface
+* 💬 Client-server chat
+* 📡 Socket communication
+* 🖥️ GUI interface
 
-**Technologies:**
-`Python` `Sockets` `Encryption` `Tkinter`
+**Technologies:** `Python` `Sockets` `Encryption` `Tkinter`
 
-</td>
+---
 
-<td width="50%">
+## 🌱 Seed Classification Using ANN
 
-## 🌱 Seed Classification using ANN
+**Artificial Intelligence & Machine Learning Project**
 
-A Machine Learning project focused on classifying seed varieties using an **Artificial Neural Network (ANN)**.
+A machine learning project using a **seed dataset** to train an **Artificial Neural Network (ANN)** for seed classification.
 
-### ✨ Features
+### Features
 
-* 📊 Seed dataset processing
+* 📊 Dataset loading
 * 🧹 Data preprocessing
 * 📚 Dataset training
-* 🧠 ANN model development
+* 🧠 ANN model
 * 📈 Model evaluation
-* 🔮 Seed classification
+* 🔮 Seed classification/prediction
 
-**Technologies:**
-`Python` `Pandas` `NumPy` `Scikit-learn` `ANN`
+**Technologies:** `Python` `Pandas` `NumPy` `Scikit-learn` `ANN`
 
-</td>
-</tr>
-
-<tr>
-<td width="50%">
+---
 
 ## ⏰ AI Alarm System
 
-An intelligent alarm application combining **AI concepts, rule-based reasoning, and search algorithms**.
+**Artificial Intelligence Project**
 
-### ✨ Features
+An intelligent alarm application that combines AI concepts, rule-based reasoning, and search algorithms.
+
+### Features
 
 * ⏰ Alarm scheduling
-* 🧠 AI-based decision logic
-* 🔎 Search algorithms
-* 🌳 BFS & DFS
-* ⚡ Informed search
-* 📋 Forward chaining
+* 🧠 Forward chaining
 * 🔄 Backward chaining
+* 🌳 BFS
+* 🌲 DFS
+* ⚡ Informed search
 * 🖥️ GUI interface
 * 🔊 Alarm notification
 
-**Technologies:**
-`Python` `AI` `BFS` `DFS` `Tkinter`
+**Technologies:** `Python` `AI` `BFS` `DFS` `Tkinter`
 
-</td>
-
-<td width="50%">
+---
 
 ## 🏦 Online Banking System
 
-A web-based banking application providing separate functionality for users and administrators.
+**Web Development & Database Project**
 
-### ✨ Features
+A web-based banking system containing separate functionality for users and administrators.
 
-* 👤 User registration & login
-* 🔐 Authentication
-* 💰 Account management
-* 💸 Banking transactions
-* 📊 Transaction history
-* 👨‍💼 Admin dashboard
+### Features
+
+* 👤 User registration
+* 🔐 User login
+* 👨‍💼 Admin login
+* 📊 Admin dashboard
 * 👥 User management
+* 💰 Account management
+* 💸 Transactions
+* 📜 Transaction history
 * 🗄️ Database integration
 
-**Technologies:**
-`PHP` `MySQL` `HTML` `CSS` `JavaScript`
+**Technologies:** `PHP` `MySQL` `HTML` `CSS` `JavaScript`
 
-</td>
-</tr>
-
-<tr>
-<td width="50%">
+---
 
 ## 🌍 Cloud Bridge Tours & Travels
 
-A responsive tourism website designed to showcase travel destinations, packages, services, and contact information.
+**Web Development Project**
 
-### ✨ Features
+A modern tourism website designed to present destinations, travel packages, services, and contact information.
+
+### Features
 
 * 🏝️ Destinations
 * 🎒 Travel packages
-* 🧭 Travel services
+* 🧭 Services
 * 📱 Responsive design
 * 🎨 Modern UI
 * 🔗 Interactive navigation
 
-**Technologies:**
-`HTML5` `CSS3` `JavaScript`
-
-</td>
-
-<td width="50%">
-
-## 💻 Data Structures & Programming
-
-Academic projects focused on fundamental computer science concepts and algorithmic problem solving.
-
-### 📚 Topics
-
-* 🔗 Linked Lists
-* 🌳 Trees
-* 🌐 Graphs
-* 🔎 Searching Algorithms
-* ↕️ Sorting Algorithms
-* 🧩 Expression Trees
-* 💾 Database Concepts
-
-**Technologies:**
-`C++` `C#` `SQL`
-
-</td>
-</tr>
-</table>
+**Technologies:** `HTML5` `CSS3` `JavaScript`
 
 ---
 
-# 📊 GitHub Analytics
+# 🧠 Computer Science Skills
+
+```text
+Data Structures
+      ↓
+Algorithms
+      ↓
+Programming
+      ↓
+Database Systems
+      ↓
+Web Development
+      ↓
+Artificial Intelligence
+      ↓
+Machine Learning
+      ↓
+Cybersecurity
+```
+
+---
+
+# 📚 Currently Learning
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Advanced%20Web%20Development-1572B6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cybersecurity-8B0000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Database%20Systems-4479A1?style=for-the-badge"/>
+
+</p>
+
+---
+
+# 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
@@ -235,10 +235,18 @@ Academic projects focused on fundamental computer science concepts and algorithm
 
 ---
 
-# 🔥 Contribution Streak
+# 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Muhammad-Ali-Shah-157&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true"/>
 </p>
 
 ---
@@ -251,44 +259,30 @@ Academic projects focused on fundamental computer science concepts and algorithm
 
 ---
 
-# 📚 Currently Learning
+# 🎯 My Goals
 
-<p align="center">
-
-<img src="https://img.shields.io/badge/Advanced_Web_Development-1572B6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cybersecurity-8B0000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Database_Development-4479A1?style=for-the-badge"/>
-
-</p>
-
----
-
-# 🎯 Goals
-
-* 🚀 Build real-world software projects
-* 💻 Become a stronger software developer
-* 🌐 Improve full-stack development skills
-* 🤖 Explore Artificial Intelligence & Machine Learning
-* 🔐 Develop cybersecurity knowledge
-* 🗄️ Improve database development skills
-* 📚 Learn new technologies
+* 🚀 Build more real-world software projects
+* 💻 Improve software development skills
+* 🌐 Become a stronger full-stack developer
+* 🤖 Explore advanced AI & Machine Learning
+* 🔐 Improve cybersecurity knowledge
+* 🗄️ Strengthen database development
+* 🧩 Improve Data Structures & Algorithms
 * 🌟 Contribute to open-source projects
 
 ---
 
-# 💡 Developer Mindset
+# 💡 My Development Philosophy
 
 <p align="center">
 
-### Learn → Build → Test → Debug → Improve → Repeat 🔄
+### Learn 📚 → Build 💻 → Test 🧪 → Debug 🔧 → Improve 🚀
 
 </p>
 
 ---
 
-# 📫 Connect With Me
+# 🤝 Connect With Me
 
 <p align="center">
 
@@ -297,7 +291,7 @@ Academic projects focused on fundamental computer science concepts and algorithm
 </a>
 
 <a href="mailto:muhammedalishah157@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </p>
@@ -308,6 +302,10 @@ Academic projects focused on fundamental computer science concepts and algorithm
 
 ### ⭐ Thanks for visiting my profile!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
+### 🚀 Keep Learning • Keep Building • Keep Growing
 
+</p>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
 </p>
