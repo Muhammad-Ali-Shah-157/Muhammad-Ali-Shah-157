@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋, I'm Muhammad Ali Shah</h1>
 
 <h3 align="center">
-Computer Science Student | Software Developer | AI & ML Enthusiast | Cybersecurity Enthusiast
+Computer Science Student | Web Developer | AI & ML Student | Cybersecurity Enthusiast
 </h3>
 
 <p align="center">
@@ -229,8 +229,8 @@ Cybersecurity
 # 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Muhammad-Ali-Shah-157&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Ali-Shah-157&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
 ---
@@ -238,7 +238,7 @@ Cybersecurity
 # 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=Muhammad-Ali-Shah-157&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -246,7 +246,7 @@ Cybersecurity
 # 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Muhammad-Ali-Shah-157&theme=tokyo-night&hide_border=true&area=true"/>
 </p>
 
 ---
